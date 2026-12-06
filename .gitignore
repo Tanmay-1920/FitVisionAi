@@ -1,0 +1,41 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Personal workout database
+data/*.db
+data/*.db-*
+
+# Private training data
+data/*.csv
+
+# Experimental model files
+models/*.joblib
+!models/temporal_classifier.joblib
+
+# Environment and editor settings
+.env
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Previous application versions
+fitvision_v2.py
+fitvision_v3.py
+fitvision_v4.py
+fitvision_v5.py
+fitvision_v6.py
+app_backup.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
+appbackup.py
+pose_landmarker_lite.task
